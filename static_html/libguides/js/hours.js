@@ -23,8 +23,10 @@ document.addEventListener('DOMContentLoaded', () => {
         // Replace a top-level menu link with <span id="top-nav-hours"></span> in title
         // with today's hours in parentheses, e.g., "(8:00am - 5:00pm)"
 	  	const hoursMenuLink = document.getElementById('top-nav-hours');
-	  	hoursMenuLink.insertAdjacentHTML('beforeend', '(' + todaysHours + ')');
-
+        if (hoursMenuLink) {
+            hoursMenuLink.insertAdjacentHTML('beforeend', '(' + todaysHours + ')');
+        }
+	  	
         // Replace all instances of <span class="libcal-hours"></span> inline
         // with today's hours, e.g., "8:00am - 5:00pm"
         const libcalHoursElements = document.querySelectorAll('.libcal-hours');
