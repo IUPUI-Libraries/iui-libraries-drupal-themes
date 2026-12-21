@@ -11,6 +11,17 @@ html[data-dark-mode=enabled][data-theme=dark] a:not(.toolbar-icon):hover {
   color: #ffffff;
   text-decoration: none;
 }
+html[data-dark-mode=enabled][data-theme=dark] #site-name {
+  color: #d1d1d1;
+}
+html[data-dark-mode=enabled][data-theme=dark] .rvt-header-menu__link {
+  color: #d1d1d1;
+  text-decoration: none;
+}
+html[data-dark-mode=enabled][data-theme=dark] .rvt-header-menu__link:hover {
+  color: #d1d1d1;
+  text-decoration: none;
+}
 html[data-dark-mode=enabled][data-theme=dark] .rvt-header-global, html[data-dark-mode=enabled][data-theme=dark] .rvt-header-local {
   color: #d1d1d1;
   background-color: #212121;
@@ -20,7 +31,7 @@ html[data-dark-mode=enabled][data-theme=dark] .rvt-header-global span.rvt-lockup
 }
 html[data-dark-mode=enabled][data-theme=dark] .rvt-header-global a, html[data-dark-mode=enabled][data-theme=dark] .rvt-header-local a {
   color: #d1d1d1;
-  text-decoration: underline;
+  text-decoration: none;
 }
 html[data-dark-mode=enabled][data-theme=dark] .rvt-header-global a:hover, html[data-dark-mode=enabled][data-theme=dark] .rvt-header-local a:hover {
   color: #d1d1d1;

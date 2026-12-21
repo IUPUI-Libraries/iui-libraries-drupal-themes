@@ -18,6 +18,21 @@
         }
     }
 
+    // Header styles
+    #site-name {
+        color: utils.$dark-mode-text;;
+    }
+
+    .rvt-header-menu__link {
+        color: utils.$dark-mode-text;
+        text-decoration: none;
+
+        &:hover {
+            color: utils.$dark-mode-text;
+            text-decoration: none;
+        }
+    }
+
     // Rivet dark mode overrides
     .rvt-header-global, .rvt-header-local {
         color: utils.$dark-mode-text;
@@ -29,7 +44,7 @@
 
         a {
             color: utils.$dark-mode-text;
-            text-decoration: underline;
+            text-decoration: none;
 
             &:hover {
                 color: utils.$dark-mode-text;
